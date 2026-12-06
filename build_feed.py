@@ -38,15 +38,15 @@ def build(eps):
     xml = f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>The Daily Pause</title>
+    <title>The Weeks Pause</title>
     <link>{BASE}/</link>
     <atom:link href="{BASE}/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A calm, seven-minute daily pause: one everyday theme, a fresh perspective and a simple practice for the day.</description>
     <language>en-gb</language>
     <lastBuildDate>{now}</lastBuildDate>
-    <itunes:author>The Daily Pause</itunes:author>
-    <itunes:image href="{BASE}/cover.jpg"/>
-    <image><url>{BASE}/cover.jpg</url><title>The Daily Pause</title><link>{BASE}/</link></image>
+    <itunes:author>The Weeks Pause</itunes:author>
+    <itunes:image href="{BASE}/cover-weeks-pause.jpg"/>
+    <image><url>{BASE}/cover-weeks-pause.jpg</url><title>The Weeks Pause</title><link>{BASE}/</link></image>
     <itunes:category text="Health &amp; Fitness"><itunes:category text="Mental Health"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
