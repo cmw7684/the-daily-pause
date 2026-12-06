@@ -6,13 +6,22 @@
     <atom:link href="https://cmw7684.github.io/the-daily-pause/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A calm, seven-minute daily pause: one everyday theme, a fresh perspective and a simple practice for the day.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 05 Dec 2026 21:02:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:52:43 +0000</lastBuildDate>
     <itunes:author>The Daily Pause</itunes:author>
     <itunes:image href="https://cmw7684.github.io/the-daily-pause/cover.jpg"/>
     <image><url>https://cmw7684.github.io/the-daily-pause/cover.jpg</url><title>The Daily Pause</title><link>https://cmw7684.github.io/the-daily-pause/</link></image>
     <itunes:category text="Health &amp; Fitness"><itunes:category text="Mental Health"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-
+    <item>
+      <title>The Fallow Field</title>
+      <description>On rest: why a pause isn't a reward for finishing, but part of what helps everything grow. Today's practice: choose a ten-minute window, leave one small task undone on purpose, and sit quietly noticing three things around you.</description>
+      <itunes:summary>On rest: why a pause isn't a reward for finishing, but part of what helps everything grow. Today's practice: choose a ten-minute window, leave one small task undone on purpose, and sit quietly noticing three things around you.</itunes:summary>
+      <pubDate>Sun, 06 Dec 2026 06:15:00 +0000</pubDate>
+      <guid isPermaLink="false">pause-8eb648a12976db98</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/a444f7c8e6facbb9b986d607034e99d4.mp4?Expires=1797142318&amp;Signature=Uq8Ww4JVtgCzu4ysJf9yrIepOeprvsQbJrs0rJN5Sbw7uA1PbjRwk8fAwgmbIWj8-AkuUltDH2sjPTZW-zyseTAexWHQgtXbYLHa2fbbizJx9Q~hMiDqklPB-xHmWvUvZQj3cfIlNuwMngaoM1didIeI2AOpV-hqnBVrQIanVJcdsQpuvlOVawptz17wlHgm-8pzIINqS2wlIumyLxWdi2wPe0xhAViNvgrduOBNMlzmS7~71NwVdpQk-0re7I3zRmiXh3J0GpcFj3lkq2-8XxaThWKZq2g5j0gEgm~hgzs3Dp056DSgS3a6XoOJqLnZfzdkq1KFD79vAtmHi4KiBQ__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
