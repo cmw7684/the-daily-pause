@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/the-daily-pause/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A calm, seven-minute daily pause: one everyday theme, a fresh perspective and a simple practice for the day.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 06 Dec 2026 07:50:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:16:54 +0000</lastBuildDate>
     <itunes:author>The Weeks Pause</itunes:author>
     <itunes:image href="https://cmw7684.github.io/the-daily-pause/cover-weeks-pause.jpg"/>
     <image><url>https://cmw7684.github.io/the-daily-pause/cover-weeks-pause.jpg</url><title>The Weeks Pause</title><link>https://cmw7684.github.io/the-daily-pause/</link></image>
     <itunes:category text="Health &amp; Fitness"><itunes:category text="Mental Health"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>The First Footprint</title>
+      <description>A Monday reflection on beginnings: you don't have to feel ready or begin well, you only have to leave one small first mark. Today's practice: before lunch, choose one thing you've been putting off and give it just two minutes, making only the very first move.</description>
+      <itunes:summary>A Monday reflection on beginnings: you don't have to feel ready or begin well, you only have to leave one small first mark. Today's practice: before lunch, choose one thing you've been putting off and give it just two minutes, making only the very first move.</itunes:summary>
+      <pubDate>Mon, 07 Dec 2026 06:16:54 +0000</pubDate>
+      <guid isPermaLink="false">pause-09deb44b897a85e9</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/6c7e87835a65165658ced14c7bf0de74.mp4?Expires=1797228851&amp;Signature=gfqLWJPrlGPDwhGXobikp13YIRwlAzQUV81V-NtG0Bl~jbLV1fWc0XYtfaemtrKDjbv6uhaJJDfb9u4qSqwe45~TU-laqIQHbmLeapKopuTIeys6OAL83H8YtIq3lA9WHHdaujxmEWGdXt5G6yKEZSDOOrLgtTI~1~1bvZ6WcfNwSI39vPqGLtKIeZ~0H45z1of~xMY8Dj0UOKuAAb08QaXjNXBu87m67sGAf3ja9siNn1jR8w8Ve8r~vGKUdIZsBznMZoUU1MQ2ZiPEC~pwgs-xcl-v~EJhVvcBLKb318D-INYV8HayK0aUIL2K0CwbXZH7Jb6YUNn3AFCZmJolrA__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Fallow Field</title>
       <description>Rest isn't a reward for finishing everything; like a fallow field, it's part of what helps everything grow. Today's practice: Choose a ten-minute window, leave one small task undone on purpose, and sit quietly noticing three things around you.</description>
