@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/the-daily-pause/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A calm, seven-minute daily pause: one everyday theme, a fresh perspective and a simple practice for the day.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 07 Dec 2026 06:16:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:26:52 +0000</lastBuildDate>
     <itunes:author>The Weeks Pause</itunes:author>
     <itunes:image href="https://cmw7684.github.io/the-daily-pause/cover-weeks-pause.jpg"/>
     <image><url>https://cmw7684.github.io/the-daily-pause/cover-weeks-pause.jpg</url><title>The Weeks Pause</title><link>https://cmw7684.github.io/the-daily-pause/</link></image>
     <itunes:category text="Health &amp; Fitness"><itunes:category text="Mental Health"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>The Frosted Windscreen</title>
+      <description>Today's theme is patience: seeing the in-between moments of a busy day not as lost time, but as part of life, taking the time they take. Today's practice: three times today, whenever you find yourself waiting, say quietly 'This is taking the time it takes', then take one slow breath and let your shoulders drop.</description>
+      <itunes:summary>Today's theme is patience: seeing the in-between moments of a busy day not as lost time, but as part of life, taking the time they take. Today's practice: three times today, whenever you find yourself waiting, say quietly 'This is taking the time it takes', then take one slow breath and let your shoulders drop.</itunes:summary>
+      <pubDate>Tue, 08 Dec 2026 06:26:52 +0000</pubDate>
+      <guid isPermaLink="false">pause-b60b0676388b986c</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/9bc82a2b0d99b5810d50690c5aa8e511.mp4?Expires=1797315675&amp;Signature=aFlu32S5kY41~A52OfI9~kQ2sFhR80PiWtpzwYc1f8XWfVD1WS3fDQfwOJI0xAQvptgmSvAYrFi1wvl64pYcDuMJmhPzAxgp739R1hR-Ig0fJGx18jj-eHqiZZhZSh3-gTJuAnxLeQqGdS~Q-~rcAR0yiJovZZoRW2-XtnI7YpAvlVCUxoQS90w6joPlLwKXD1CFxcjOQwOSUrRkZX7V8vNQ8Qdkatp6qmXhCHNTs0vBmFh6ritkXaXRgC~wxJ~13piW0qJDhheH2nPqHKGvSjE0GNCr6gZRvQpkvwZ27Rp0I1JAYYQVQWvz~sPKEk1fJv5lIjvF76fvAWZLY73PwA__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The First Footprint</title>
       <description>A Monday reflection on beginnings: you don't have to feel ready or begin well, you only have to leave one small first mark. Today's practice: before lunch, choose one thing you've been putting off and give it just two minutes, making only the very first move.</description>
