@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/the-daily-pause/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A calm, seven-minute daily pause: one everyday theme, a fresh perspective and a simple practice for the day.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 06:26:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:19:09 +0000</lastBuildDate>
     <itunes:author>The Weeks Pause</itunes:author>
     <itunes:image href="https://cmw7684.github.io/the-daily-pause/cover-weeks-pause.jpg"/>
     <image><url>https://cmw7684.github.io/the-daily-pause/cover-weeks-pause.jpg</url><title>The Weeks Pause</title><link>https://cmw7684.github.io/the-daily-pause/</link></image>
     <itunes:category text="Health &amp; Fitness"><itunes:category text="Mental Health"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>The Half-Heard Story</title>
+      <description>Today's theme is listening: how a busy mind can leave little room for the people we love, and how a few minutes of real attention can help someone feel truly heard. Today's practice: once today, when someone starts telling you something, put down what's in your hands, turn towards them, and ask one more question before you reply.</description>
+      <itunes:summary>Today's theme is listening: how a busy mind can leave little room for the people we love, and how a few minutes of real attention can help someone feel truly heard. Today's practice: once today, when someone starts telling you something, put down what's in your hands, turn towards them, and ask one more question before you reply.</itunes:summary>
+      <pubDate>Wed, 09 Dec 2026 06:19:09 +0000</pubDate>
+      <guid isPermaLink="false">pause-ccaebe7cda255992</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/0ed2a08f82201b7dc80aaec5460af89f.mp4?Expires=1797465600&amp;Signature=JJFPcLrBf~fiIeCZq02CQj0dLaODZNPsAg7N9f0cyYLXPQ0Mi-ci~qE~qhD-DrWkLs4GTeGGTYTi8BAQb0d~MnDdHtEjy9oO64ZkfiWokvIy2AyPCrOlfW3q9fgSd2eO1mvmUpjHBm65QQPGKMse-Ec7cxvPHoYllxrQQdYmS2z8QAXhA9U2QR1XYjGc6yEjtrgU71RuMGFpSfxrFE78py1BzyUA9Ao5xb8ON9U3O2ii5cVpJ1Rz7wAUW-vvRbZWXOqSI34thMLW9anjhXTWPQCfSJc0nmx3O69jAF-9nwJs-4kLSr5x9kIngQcEAnLEjyQlZ~t-7Di3yN4c-PtLlA__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Frosted Windscreen</title>
       <description>Today's theme is patience: seeing the in-between moments of a busy day not as lost time, but as part of life, taking the time they take. Today's practice: three times today, whenever you find yourself waiting, say quietly 'This is taking the time it takes', then take one slow breath and let your shoulders drop.</description>
