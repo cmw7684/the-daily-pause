@@ -136,15 +136,15 @@ def rain(n, rng, level=1.0):
     bed = np.array([lp(bp(c, 600, 5000), 3500) for c in white]) * 0.18
     bed *= (0.8 + 0.2 * smooth_random(n, 0.1, rng))
     drops = np.zeros((2, n))
-    count = int(n / SR * 22)
+    count = int(n / SR * 8)
     for _ in range(count):
         p = rng.integers(0, n - 2000)
         ch = rng.integers(0, 2)
-        L = rng.integers(200, 900)
-        f = 1800 + 3500 * rng.random()
+        L = rng.integers(900, 2400)
+        f = 1100 + 1700 * rng.random()
         tt = np.arange(L) / SR
-        drops[ch, p:p + L] += np.sin(2 * np.pi * f * tt) * np.exp(-tt * 180) * (0.15 + 0.3 * rng.random())
-    drops = np.array([lp(c, 7000) for c in drops])
+        drops[ch, p:p + L] += np.sin(2 * np.pi * f * tt) * np.exp(-tt * 70) * (0.12 + 0.22 * rng.random())
+    drops = np.array([lp(c, 4500) for c in drops])
     t = np.arange(n) / SR
     drone = np.zeros((2, n))
     for f, a in ((73.42, 1.0), (110.0, 0.6), (146.83, 0.35)):
