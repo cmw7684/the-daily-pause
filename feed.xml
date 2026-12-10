@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/the-daily-pause/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A calm, seven-minute daily pause: one everyday theme, a fresh perspective and a simple practice for the day.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:19:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:17:01 +0000</lastBuildDate>
     <itunes:author>The Weeks Pause</itunes:author>
     <itunes:image href="https://cmw7684.github.io/the-daily-pause/cover-weeks-pause.jpg"/>
     <image><url>https://cmw7684.github.io/the-daily-pause/cover-weeks-pause.jpg</url><title>The Weeks Pause</title><link>https://cmw7684.github.io/the-daily-pause/</link></image>
     <itunes:category text="Health &amp; Fitness"><itunes:category text="Mental Health"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>The Torch Beam</title>
+      <description>Focus doesn't have to be a strain: like a torch on a dark December path, it's simply choosing where to point your light, for now. Today's practice: twice today, choose one task, take a slow breath, say 'just this', and give it fifteen undivided minutes, gently bringing your attention back whenever it drifts.</description>
+      <itunes:summary>Focus doesn't have to be a strain: like a torch on a dark December path, it's simply choosing where to point your light, for now. Today's practice: twice today, choose one task, take a slow breath, say 'just this', and give it fifteen undivided minutes, gently bringing your attention back whenever it drifts.</itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 06:17:01 +0000</pubDate>
+      <guid isPermaLink="false">pause-8492928ad68ee6d7</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/7535aad7bfb84105adb3c012d824ddc9.mp4?Expires=1797552000&amp;Signature=Vl58vJOTZW79fClM4bINj6JIb77FIYMaJAbwJNBlGV0ZoyULhuhjuD6EiLOS2nm2Es7oaz4QAiqT~c5Drecp~tH15Jg0hiuZj14xkfbOn47PYq6UVlwoi84oT-XjiItOCfkPJxuaAr8QPATok3vybRUwHVZWM1vLzJ3DNIqXDojFY-G0niWVabTa7YVPl48bBHPmOn8nPuFmPHkCChN2Ce~zg3mrlert86K5ivpuPoeraaTK62ITT0AUE~8mfTUiaI6UOZnGjScb3IbpOEITfcTCv2TW0mtV2C16oYYY2696TmOp0vvh9zLjnccpIe2YpcWMeG3k6i3USUQIuy0vJw__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Half-Heard Story</title>
       <description>Today's theme is listening: how a busy mind can leave little room for the people we love, and how a few minutes of real attention can help someone feel truly heard. Today's practice: once today, when someone starts telling you something, put down what's in your hands, turn towards them, and ask one more question before you reply.</description>
