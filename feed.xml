@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/the-daily-pause/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A calm, seven-minute daily pause: one everyday theme, a fresh perspective and a simple practice for the day.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:24:42 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:26:32 +0000</lastBuildDate>
     <itunes:author>The Weeks Pause</itunes:author>
     <itunes:image href="https://cmw7684.github.io/the-daily-pause/cover-weeks-pause.jpg"/>
     <image><url>https://cmw7684.github.io/the-daily-pause/cover-weeks-pause.jpg</url><title>The Weeks Pause</title><link>https://cmw7684.github.io/the-daily-pause/</link></image>
     <itunes:category text="Health &amp; Fitness"><itunes:category text="Mental Health"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>The Second Cup</title>
+      <description>Today's theme is gratitude: not having more, but missing less of the small good moments already in your day. Today's practice: three times today, when you notice something good, stop for one slow breath and silently say 'this is good', letting the moment land.</description>
+      <itunes:summary>Today's theme is gratitude: not having more, but missing less of the small good moments already in your day. Today's practice: three times today, when you notice something good, stop for one slow breath and silently say 'this is good', letting the moment land.</itunes:summary>
+      <pubDate>Sat, 12 Dec 2026 06:26:32 +0000</pubDate>
+      <guid isPermaLink="false">pause-cf3750ce077d5472</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/48b684519133ebddb69c360a0a8ca4c4.mp4?Expires=1797724800&amp;Signature=TIztebF8ok6oK5Bbqs9ZIbNWLT0fOffQ76qGiI4iFt7mH~mpfPcYseWmj3gBgVwZBKjbKZzpUAvYQNHtggYNyrmkZCj1B7GEHOK~~dV4mCjqZIIK1hpG6ULBVKBXSgutgxMPH4ohyukwhLM-yAJIa-4v2C4lEeWSsyFHqvCj54X9boQIjyMAosi81MEF5XPuVZk6bFqJnJLPbAnqAw98AODt~cZQwVNf3SJKFCY1pRnWfruAMNrmN2kg1NgJTGUj6pEKWiueHliEkgZVSbyP4-Ne0~QsiCAH81VfmW1yUDxyX2uFqP0paxNn16oZWI8Sk97dFM5luv8zxRjyWhGIzA__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Unfinished List</title>
       <description>Today's theme is letting go of the things that didn't get done this week, and setting the list down so you can arrive in the weekend. Today's practice: at the end of your working day, write down everything still undone, give the three most important items a time to pick them up next, then fold the list away and say, 'That's enough for this week.'</description>
