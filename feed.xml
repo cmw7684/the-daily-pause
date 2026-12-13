@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/the-daily-pause/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A calm, seven-minute daily pause: one everyday theme, a fresh perspective and a simple practice for the day.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 12 Dec 2026 06:26:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:22:10 +0000</lastBuildDate>
     <itunes:author>The Weeks Pause</itunes:author>
     <itunes:image href="https://cmw7684.github.io/the-daily-pause/cover-weeks-pause.jpg"/>
     <image><url>https://cmw7684.github.io/the-daily-pause/cover-weeks-pause.jpg</url><title>The Weeks Pause</title><link>https://cmw7684.github.io/the-daily-pause/</link></image>
     <itunes:category text="Health &amp; Fitness"><itunes:category text="Mental Health"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>The Spilled Tea</title>
+      <description>A gentle look at the harsh voice we save for ourselves, and how to turn the kindness we give others inward. Today's practice: three times today, when you catch a harsh inner voice after a small mistake, ask 'What would I say to a friend right now?' and say that to yourself instead.</description>
+      <itunes:summary>A gentle look at the harsh voice we save for ourselves, and how to turn the kindness we give others inward. Today's practice: three times today, when you catch a harsh inner voice after a small mistake, ask 'What would I say to a friend right now?' and say that to yourself instead.</itunes:summary>
+      <pubDate>Sun, 13 Dec 2026 06:22:10 +0000</pubDate>
+      <guid isPermaLink="false">pause-ce858d325eb297e3</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/bc0f90d4f69c96bfec75181e6506c2f8.mp4?Expires=1797811200&amp;Signature=PYGmhDwAc1mMNHNAKYyjebcvuC83PNG2FmSFHXW1ujsk8u36P~jI6y~al3JM~didcVs~I9qr-Nd39eMux2SjCJRxInDQBn8-V4fPavhDhodz5lkFyghBRX--n~PyQ5BGYaKEa4TGGC0~jk7ZEqfSvO4R9cOSg2YcoUqDTuhormX7tQpxGsmQVC4k8y5Fu4x9579uPbhReRAF6RO9C7Cjf04QexZkX5m1Z-zX35XHyOvPj-unoJEFIu66hmfrxzkfkei1Qkza9Y2au1YG0Nswa1z7LFreaVJw-8XiDLUJNMB8~P-whU5GrRBWvX-LoEjyEbS5~RkMsPfAwH1DWO~rYA__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Second Cup</title>
       <description>Today's theme is gratitude: not having more, but missing less of the small good moments already in your day. Today's practice: three times today, when you notice something good, stop for one slow breath and silently say 'this is good', letting the moment land.</description>
