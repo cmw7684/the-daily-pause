@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/the-daily-pause/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A calm, seven-minute daily pause: one everyday theme, a fresh perspective and a simple practice for the day.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 13 Dec 2026 06:22:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:24:24 +0000</lastBuildDate>
     <itunes:author>The Weeks Pause</itunes:author>
     <itunes:image href="https://cmw7684.github.io/the-daily-pause/cover-weeks-pause.jpg"/>
     <image><url>https://cmw7684.github.io/the-daily-pause/cover-weeks-pause.jpg</url><title>The Weeks Pause</title><link>https://cmw7684.github.io/the-daily-pause/</link></image>
     <itunes:category text="Health &amp; Fitness"><itunes:category text="Mental Health"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>The Garden Gate</title>
+      <description>A Monday reflection on boundaries as kind, gentle lines that let you say yes to what matters most. Today's practice: once today, when someone asks something of you, say 'let me check, and I'll come back to you', then ask yourself what saying yes would mean saying no to before you answer.</description>
+      <itunes:summary>A Monday reflection on boundaries as kind, gentle lines that let you say yes to what matters most. Today's practice: once today, when someone asks something of you, say 'let me check, and I'll come back to you', then ask yourself what saying yes would mean saying no to before you answer.</itunes:summary>
+      <pubDate>Mon, 14 Dec 2026 06:24:24 +0000</pubDate>
+      <guid isPermaLink="false">pause-19b2621647c288b1</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/3506ab9ffa33b5fdac7b82dbe8592281.mp4?Expires=1797897600&amp;Signature=Dpf5xlvYj7VPO~~xf2Z7H3gf0K5U03x-sDFdH8Uxcn4DhMJZMEzXxWAFLsSZzEY~EdDfX4iI77hPj-cqzyroh15bH10cYbVYjlndb2KV85sn1IHdmpIphIlB-YqqjLim~Z4D1NFZtkHNqEloAdMDINkhYw19909oMEOqD0fnJGx8T3In-tSGqDsZVwWPopcblG5T0fQBfckmf40BGmegLDmmMAuFQDhjFFmihnl0f3nN2e~Eb0UijC2DaDGj7DFXx3NHvLeivYfQY8bSfvBAQ8bf4NEW50nsKMp3giacs7fAVd0SHq5VR1A~afIRguh57gFcdIOkkcfkqCJWnb0ymg__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Spilled Tea</title>
       <description>A gentle look at the harsh voice we save for ourselves, and how to turn the kindness we give others inward. Today's practice: three times today, when you catch a harsh inner voice after a small mistake, ask 'What would I say to a friend right now?' and say that to yourself instead.</description>
