@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/the-daily-pause/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A calm, seven-minute daily pause: one everyday theme, a fresh perspective and a simple practice for the day.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 14 Dec 2026 06:24:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:23:18 +0000</lastBuildDate>
     <itunes:author>The Weeks Pause</itunes:author>
     <itunes:image href="https://cmw7684.github.io/the-daily-pause/cover-weeks-pause.jpg"/>
     <image><url>https://cmw7684.github.io/the-daily-pause/cover-weeks-pause.jpg</url><title>The Weeks Pause</title><link>https://cmw7684.github.io/the-daily-pause/</link></image>
     <itunes:category text="Health &amp; Fitness"><itunes:category text="Mental Health"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>The Other End</title>
+      <description>Asking for help can be a small act of courage, and a way of making room for someone else. Today's practice: Once today, choose one small thing you're carrying that has room for two, ask someone for help in one clear sentence, then take a slow breath and leave the space open for their answer.</description>
+      <itunes:summary>Asking for help can be a small act of courage, and a way of making room for someone else. Today's practice: Once today, choose one small thing you're carrying that has room for two, ask someone for help in one clear sentence, then take a slow breath and leave the space open for their answer.</itunes:summary>
+      <pubDate>Tue, 15 Dec 2026 06:23:18 +0000</pubDate>
+      <guid isPermaLink="false">pause-24c325ff2225cb0a</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/8717f7aa2873e6c9f263ec85724e1584.mp4?Expires=1797984000&amp;Signature=VDRyuJgbEqELqBRjjImuqDAjcyHkZCohRBMxPFunUJsOqlbwricrZrHKDKiutBjVALNmh7oJV0w-oWmt8sIuqdKOE3WASKP3TBjFdwnPb6cXCI49qL~YXZspD6OIMbwhq8TlDqiwAp2dPXyPRJNntbUYOo4hWXxUy8ha2q3DVfK2~iFGYyqD1ePI1OHzxNYuufP2qO2YzfuZI~Ujg-xaeWJr1MY5TmRWOQaMQ9ywJKZzwrXBDi9Q5vFyUrcpSn0hFt2SeHyQFPSAtEJwj3tMM0bJkJ70oFyFI010x-vodlJaqnDOa2aJpdDsjvCWZJwOPIIFyUrv4B9FynOGJlNtQA__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Garden Gate</title>
       <description>A Monday reflection on boundaries as kind, gentle lines that let you say yes to what matters most. Today's practice: once today, when someone asks something of you, say 'let me check, and I'll come back to you', then ask yourself what saying yes would mean saying no to before you answer.</description>
