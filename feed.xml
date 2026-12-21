@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/the-daily-pause/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A calm, seven-minute daily pause: one everyday theme, a fresh perspective and a simple practice for the day.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:24:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:40:16 +0000</lastBuildDate>
     <itunes:author>The Weeks Pause</itunes:author>
     <itunes:image href="https://cmw7684.github.io/the-daily-pause/cover-weeks-pause.jpg"/>
     <image><url>https://cmw7684.github.io/the-daily-pause/cover-weeks-pause.jpg</url><title>The Weeks Pause</title><link>https://cmw7684.github.io/the-daily-pause/</link></image>
     <itunes:category text="Health &amp; Fitness"><itunes:category text="Mental Health"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>A Few Seconds More</title>
+      <description>On the shortest day of the year, a reflection on hope: most good change arrives quietly, a few seconds at a time, long before we can see it. Today's practice: when you switch on the first lamp this afternoon, take one slow breath and silently finish the sentence 'A little more light is coming into...' with one small, true thing.</description>
+      <itunes:summary>On the shortest day of the year, a reflection on hope: most good change arrives quietly, a few seconds at a time, long before we can see it. Today's practice: when you switch on the first lamp this afternoon, take one slow breath and silently finish the sentence 'A little more light is coming into...' with one small, true thing.</itunes:summary>
+      <pubDate>Mon, 21 Dec 2026 13:40:16 +0000</pubDate>
+      <guid isPermaLink="false">pause-bdfd4dd186945394</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/b73f348021b2fd3ea8cc5cb38e6f73d1.mp4?Expires=1798502400&amp;Signature=iPJzlRCGrk1pMT1vrM6wU3wJrdrjpr5as3gtGoj0DDzW9iBCYKXJbjNDUCZnEs2Do7kdM2jXaPXC9WySu4C20wpuBGNM4QkaXM~xC50AocA2~7ZEUkZxy45OPqRBlFvK9sqbFHC~wHmtMIn-llFwfVIt4HVPZS-CY8Z6ghCox-XfWsR-~-Venazzi97yagODXm2pZlCqnbA0Wy9Mri2JLIDMj4SZm0Q1-9QXe~bU0AfVg4DW0CHid0S9dokPOHPStW8MkVR9Itv2CIABe65vNLlxiBWyR9F1FtuqEcfGFv-5SJnoDiD838ktopqyNaITYG0H5HYOIHuYZhwC3Rkutw__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Boots by the Door</title>
       <description>On transitions: why the small gaps between one part of the day and the next deserve a moment of their own. Today's practice: at three crossings in your day, stop before you go in, breathe out and silently name what you're leaving, then breathe in and name what you're walking into.</description>
