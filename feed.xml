@@ -6,13 +6,23 @@
     <atom:link href="https://cmw7684.github.io/the-daily-pause/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A calm, seven-minute daily pause: one everyday theme, a fresh perspective and a simple practice for the day.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:23:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:22:10 +0000</lastBuildDate>
     <itunes:author>The Weeks Pause</itunes:author>
     <itunes:image href="https://cmw7684.github.io/the-daily-pause/cover-weeks-pause.jpg"/>
     <image><url>https://cmw7684.github.io/the-daily-pause/cover-weeks-pause.jpg</url><title>The Weeks Pause</title><link>https://cmw7684.github.io/the-daily-pause/</link></image>
     <itunes:category text="Health &amp; Fitness"><itunes:category text="Mental Health"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>The Last Pages</title>
+      <description>Between Christmas and the new year, a gentle look back at the year as a map of what you carried and how you grew, not a test to be marked. Today's practice: once today, in a quiet moment, take one slow breath and finish the sentence 'This year, I learned to...' with one thing you can handle now that you couldn't a year ago.</description>
+      <itunes:summary>Between Christmas and the new year, a gentle look back at the year as a map of what you carried and how you grew, not a test to be marked. Today's practice: once today, in a quiet moment, take one slow breath and finish the sentence 'This year, I learned to...' with one thing you can handle now that you couldn't a year ago.</itunes:summary>
+      <pubDate>Wed, 30 Dec 2026 06:22:10 +0000</pubDate>
+      <guid isPermaLink="false">pause-6b4b169b62a798a2</guid>
+      <enclosure url="https://files2.heygen.ai/aws_pacific/avatar_tmp/b1c0009dff744405a782fe117f22ccf0/b7f9402634d71fbd3e574ad9b01bc191.mp4?Expires=1799280000&amp;Signature=ZXTNrdUUF6PPDOACooFL4VMF03F0WH7xtSRN6HcGBqJnNvNQbTpa0QpGhnS2q1HgViurVKyJWN~v~9XhBNAdZpAunVbdZPXIk653mBypVt83ut5h9hw1w38L05Ej50BiKA0V7HWVVaZhFDVGttNk2XZ0GX-gQtPkd4La6MOr0NBDbptXuB-ohbx4O2bQ-QwpK-3S5KGBGa-6sZ~XSkrDyofowzTaOme-RAQk271k~HP9vwEox3uXhuG7N0z7I4Kc8jUuxALF6bIr3GjiZYYhdBqX9rKhJMsGecjmPkPzCqA~01GJtxuSpgRoZVVX2IF0Y8B0SXQUTrleorG7wrZArw__&amp;Key-Pair-Id=K3H8X2ML80PLF9" length="30000000" type="video/mp4"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>The Puzzle on the Table</title>
       <description>In the quiet, in-between days after Christmas, a half-finished jigsaw shows how swapping certainty for curiosity can soften the unexpected moments of an ordinary day. Today's practice: three times today, when something catches you off guard, take one slow breath before reacting and finish the sentence 'I wonder...' with one honest question.</description>
